@@ -211,6 +211,8 @@ GitHub Statistics
 
 <div align="center">
 
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=ajya97&show_icons=true&bg_color=070D24&title_color=38BDF8&text_color=CBD5E1&icon_color=8B5CF6&border_color=1E2A5A" alt="Ajeet's GitHub profile statistics" />
+
 <p>
 <img src="https://streak-stats.demolab.com?user=ajya97&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="Ajeet Yadav GitHub Streak Stats" />
 </p>
@@ -221,10 +223,7 @@ GitHub Statistics
 </p>
 
 <p>
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=ajya97&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=12&margin-h=12" alt="Ajeet Yadav GitHub Trophies" />
-</a>
-</p>
+<img src="https://github-trophies.vercel.app/?username=ajya97&theme=tokyonight&no-frame=true&column=6&margin-w=8" alt="Ajeet's GitHub trophies" /></p>
 
 </div>
 
