@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/header.svg" alt="Ajeet Yadav — Aspiring AI and ML Engineer Banner" width="100%" />
+<img src="./banner.png" alt="Ajeet Yadav — Aspiring AI and ML Engineer Banner" width="100%" />
 
 <br />
 
