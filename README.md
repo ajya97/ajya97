@@ -211,14 +211,7 @@ GitHub Statistics
 
 <div align="center">
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=ajya97&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0" alt="Ajeet Yadav GitHub Stats" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajya97&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Ajeet Yadav Top Languages" height="175" />
-</p>
 
-<p>
-<img src="https://streak-stats.demolab.com?user=ajya97&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="Ajeet Yadav GitHub Streak Stats" />
-</p>
 
 <p>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ajya97&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=F8FAFC&area=true&hide_border=true" alt="Ajeet Yadav Contribution Graph" width="96%" />
