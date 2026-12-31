@@ -211,6 +211,9 @@ GitHub Statistics
 
 <div align="center">
 
+<p>
+<img src="https://streak-stats.demolab.com?user=ajya97&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="Ajeet Yadav GitHub Streak Stats" />
+</p>
 
 
 <p>
